@@ -1,0 +1,46 @@
+Parametric curves
+Allow adding of mathematical functions such as sin cos, x^2 etc…
+
+Features
+Slope & near proximity snap
+Star Shape w/ ability to change edge stars 
+Bezier Curve 
+Knife cut
+Point that defines triangulation w/ preview 
+Shape Presets & Stamp Tool
+Boolean Operations  
+Point editor & Edge editor  
+Layer Management 
+View Scaling 
+Undo/Redo (Stack or Queue that contains prev info)
+Corner Smoother
+LIne snapping when making line segments
+Tear drop tool ? 
+Shift Duplicate 
+
+Create polar graphs. Convert to rect to display it of course. 
+Rose curves
+
+Unsure 
+Centroid & Circumenter
+Teardrop & Heart tool, curve tools? 
+Non-uniform Scaling 
+Skewing 
+Grid Snapping - For point placing
+Derivatives? 
+
+Slope snap as well as point alignment…
+
+Effects 
+Sub division. Divide all line segments in half
+Repeat via columns, rows, or radially
+Washer - Polygon hole 
+Tunnel - Create a repeating tunneling pattern. 
+Mirror tools - Could mirro tools be used to repeat via columns rows or radially. 
+So we use mirror tools for both effects basically. 
+
+
+
+
+
+Stretch images freely by freely moving points of a rectangle?

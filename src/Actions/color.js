@@ -1,0 +1,6 @@
+
+// iterate through all div, if you hit any of them, 
+// check their children. 
+// attach code to it... 
+
+// you have to keep track of the id's however... 
